@@ -2,7 +2,7 @@
 
 Portafolio personal de desarrollo de software, creado para presentar mi perfil profesional, habilidades, trayectoria educativa y proyectos destacados.
 
-**Sitio web:** [Ver portafolio](https://yulianaquinterob.github.io/portfolio/)
+**Sitio web:** [Ver portafolio](https://yuliana-portafolio.netlify.app/)
 
 ## Vista previa
 
